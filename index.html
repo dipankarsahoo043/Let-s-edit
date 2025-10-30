@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Editkaro.in | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://kit.fontawesome.com/a2d9d6e6b2.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header>
+    <h1>Editkaro.in 🎬</h1>
+    <p class="tagline">Creative Video Editing & Social Media Marketing Agency</p>
+    <nav>
+      <button class="filter-btn active" data-category="all">All</button>
+      <button class="filter-btn" data-category="short">Short-form</button>
+      <button class="filter-btn" data-category="long">Long-form</button>
+      <button class="filter-btn" data-category="gaming">Gaming</button>
+      <button class="filter-btn" data-category="football">Football</button>
+      <button class="filter-btn" data-category="anime">Anime</button>
+      <button class="filter-btn" data-category="ads">Ads</button>
+    </nav>
+  </header>
+
+  <section class="portfolio">
+  <!-- Short-form -->
+  <div class="video-card" data-category="short">
+    <video muted loop playsinline preload="metadata">
+      <source src="videos/Short1.mp4" type="video/mp4">
+    </video>
+    <div class="info">
+      <h3>Short-Form Edit</h3>
+      <p>Quick, punchy Instagram Reels edit.</p>
+    </div>
+  </div>
+
+  <div class="video-card" data-category="short">
+    <video muted loop playsinline preload="metadata">
+      <source src="videos/short2.mp4" type="video/mp4">
+    </video>
+    <div class="info">
+      <h3>Short Reels</h3>
+      <p>Fast-paced transitions & snappy cuts.</p>
+    </div>
+  </div>
+
+  <!-- Long-form -->
+  <div class="video-card" data-category="long">
+    <video muted loop playsinline preload="metadata">
+      <source src="videos/long1.mp4" type="video/mp4">
+    </video>
+    <div class="info">
+      <h3>Long-Form Edit</h3>
+      <p>YouTube vlog with cinematic storytelling.</p>
+    </div>
+  </div>
+
+  <div class="video-card" data-category="long">
+    <video muted loop playsinline preload="metadata">
+      <source src="videos/long2.mp4" type="video/mp4">
+    </video>
+    <div class="info">
+      <h3>Podcast Edit</h3>
+      <p>Professional long-form editing workflow.</p>
+    </div>
+  </div>
+
+  <!-- Gaming -->
+  <div class="video-card" data-category="gaming">
+    <video muted loop playsinline preload="metadata">
+      <source src="videos/gaming1.mp4" type="video/mp4">
+    </video>
+    <div class="info">
+      <h3>Gaming Highlights</h3>
+      <p>High-energy FPS montage.</p>
+    </div>
+  </div>
+
+  <div class="video-card" data-category="gaming">
+    <video muted loop playsinline preload="metadata">
+      <source src="videos/gaming2.mp4" type="video/mp4">
+    </video>
+    <div class="info">
+      <h3>Esports Edit</h3>
+      <p>Professional gaming showreel.</p>
+    </div>
+  </div>
+
+  <!-- Football -->
+  <div class="video-card" data-category="football">
+    <video muted loop playsinline preload="metadata">
+      <source src="videos/football1.mp4" type="video/mp4">
+    </video>
+    <div class="info">
+      <h3>Football Edit</h3>
+      <p>Goal montage with slow motion effects.</p>
+    </div>
+  </div>
+
+  <div class="video-card" data-category="football">
+    <video muted loop playsinline preload="metadata">
+      <source src="videos/football2.mp4" type="video/mp4">
+    </video>
+    <div class="info">
+      <h3>Sports Hype Edit</h3>
+      <p>Dynamic motion tracking & color grading.</p>
+    </div>
+  </div>
+
+  <!-- Anime -->
+  <div class="video-card" data-category="anime">
+    <video muted loop playsinline preload="metadata">
+      <source src="videos/anime1.mp4" type="video/mp4">
+    </video>
+    <div class="info">
+      <h3>Anime Edit</h3>
+      <p>Stylized and emotional AMV edit.</p>
+    </div>
+  </div>
+
+  <div class="video-card" data-category="anime">
+    <video muted loop playsinline preload="metadata">
+      <source src="videos/anime2.mp4" type="video/mp4">
+    </video>
+    <div class="info">
+      <h3>Anime AMV</h3>
+      <p>Fast transitions and beat sync editing.</p>
+    </div>
+  </div>
+
+  <!-- Ads -->
+  <div class="video-card" data-category="ads">
+    <video muted loop playsinline preload="metadata">
+      <source src="videos/ad1.mp4" type="video/mp4">
+    </video>
+    <div class="info">
+      <h3>Product Ad</h3>
+      <p>Creative ad with motion graphics.</p>
+    </div>
+  </div>
+
+  <div class="video-card" data-category="ads">
+    <video muted loop playsinline preload="metadata">
+      <source src="videos/ad2.mp4" type="video/mp4">
+    </video>
+    <div class="info">
+      <h3>Brand Commercial</h3>
+      <p>High-end product showcase edit.</p>
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox">
+    <video id="lightboxVideo" controls autoplay></video>
+    <span class="close">&times;</span>
+  </div>
+
+  <!-- Contact Us Section -->
+  <section id="contact">
+    <h2>Contact Us 💬</h2>
+    <p>Let’s bring your vision to life! Reach out for video editing, ad creation, or content marketing projects.</p>
+
+    <div class="contact-info">
+      <div class="email"><i class="fas fa-envelope"></i> info@editkaro.in</div>
+      <div class="phone"><i class="fas fa-phone"></i> +91 98765 43210</div>
+    </div>
+
+    <div class="social-links">
+      <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.youtube.com/" target="_blank"><i class="fab fa-youtube"></i></a>
+      <a href="https://www.linkedin.com/" target="_blank"><i class="fab fa-linkedin"></i></a>
+      <a href="mailto:info@editkaro.in"><i class="fas fa-envelope"></i></a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Editkaro.in | Designed by Dipankar Sahoo</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
